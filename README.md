@@ -4,7 +4,7 @@
 
 ### Frontend 
 
-Изучаю веб-разработку, создаю приложения и расту с каждым проектом.
+Изучаю frontend, создаю приложения на JavaScript и осваиваю React с TypeScript.
 
 [Проекты](#-мои-проекты) · [Стек](#-tech-stack) · [Сейчас изучаю](#-сейчас-в-фокусе)
 
@@ -15,7 +15,7 @@
 ### 👋 Немного обо мне
 
 - 💻 Создаю приложения на **HTML, CSS и JavaScript**.
-- 🌱 Осваиваю **TypeScript** и углубляю знания JavaScript.
+- ⚛️ Осваиваю **React с TypeScript**: компоненты, типизированные props и состояние через `useState`.
 - 🧪 Учусь проверять код тестами и автоматизировать публикацию.
 - 🛠 Люблю разбираться, как всё работает — от обработчика события до сохранения данных.
 - ⚡ Мой подход: **разобраться → попробовать → ошибиться → сделать лучше**.
@@ -37,14 +37,16 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
-**Изучаю**
+**Осваиваю на практике**
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### 🚀 Мои проекты
 
 | Проект | Что внутри | Технологии |
 | :--- | :--- | :--- |
+| ⚛️ [**React Practice**](https://github.com/BeLiXioM/react-practice) | Учебные карточки товаров: типизированные props, независимые счётчики и расчёт стоимости | React · TypeScript · Vite |
 | 🗓 [**Task Planner**](https://github.com/BeLiXioM/task-planner) | Задачи, сроки, фильтры и сохранение данных в браузере | JavaScript · Vite · Vitest |
 | 🛒 [**Product Catalog**](https://github.com/BeLiXioM/product-catalog) | Поиск, фильтрация, скидки и корзина товаров | JavaScript · ES Modules · fetch |
 | 📚 [**JS Practice**](https://github.com/BeLiXioM/js-practice) | Упражнения на функции, массивы, асинхронность и типизацию | JavaScript · TypeScript |
@@ -52,7 +54,8 @@
 ### 🌱 Сейчас в фокусе
 
 - **JavaScript глубже** — замыкания, контекст, асинхронность и работа с данными.
-- **TypeScript на практике** — типы, объединения и типизация функций.
+- **React на практике** — переиспользуемые компоненты, props, `useState` и обработка событий.
+- **TypeScript в интерфейсах** — типизация props, необязательные свойства и функции.
 - **Качество кода** — понятная структура, обработка ошибок и тестирование.
 
 ---
